@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Muneraaa/IR-SMJ/master/vision.PNG)
