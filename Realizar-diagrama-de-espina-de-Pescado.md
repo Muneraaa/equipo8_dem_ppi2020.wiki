@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Muneraaa/IR-SMJ/master/Captura.PNG)
+![](https://raw.githubusercontent.com/Muneraaa/IR-SMJ/master/diagrama.PNG)
