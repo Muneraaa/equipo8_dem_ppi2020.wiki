@@ -1,1 +1,1 @@
-## Mejorar su forma física mediante las rutinas simple que se les facilita en la página web, también a aquellas personas que no tiene un control de su día a día, entonces ayudar a tener un recordatorio que te ayude para saber cuándo debes de hacer ejercicio. Aquellas personas con sobre peso que puedan mejorar su estado físico, apariencia personal y que estén interesados en bajar de peso; o las personas que tienen peso estable que puedan tonificar su cuerpo para lograr el objetivo propuesto.
+![](https://raw.githubusercontent.com/Muneraaa/IR-SMJ/master/Interesado1.PNG)
