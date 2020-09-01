@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/Muneraaa/IR-SMJ/master/WhatsApp%20Image%202020-08-21%20at%208.27.30%20PM.jpeg)
